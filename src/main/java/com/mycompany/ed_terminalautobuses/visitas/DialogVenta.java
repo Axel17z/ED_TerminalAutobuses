@@ -68,7 +68,6 @@ public class DialogVenta extends javax.swing.JDialog {
         int precio = calcularPrecio(origen, destino);
         txtPrecio.setText(String.valueOf(precio));
 
-        // Conectar con VentanaPrincipal
         VentanaPrincipal ventana = (VentanaPrincipal) getParent();
         boolean vendido = ventana.venderBoleto(nombre, origen, destino, precio, numeroAsientoSeleccionado);
         

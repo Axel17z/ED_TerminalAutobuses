@@ -20,7 +20,6 @@ public class Pasajero {
         this.numeroAsiento = numeroAsiento;
     }
     
-    // Getters y Setters
     public String getNombre() { return nombre; }
     public String getOrigen() { return origen; }
     public String getDestino() { return destino; }

@@ -24,7 +24,6 @@ public class Terminal {
         gananciasTotales = 0;
         pasajeros = new ArrayList<>();
         
-        // Inicializar 20 asientos
         asientos = new ArrayList<>();
         for (int i = 1; i <= 20; i++) {
             asientos.add(new Asiento(i));
@@ -45,7 +44,6 @@ public class Terminal {
     public void avanzarTerminal() {
         if (terminalActual < terminales.size() - 1) {
             terminalActual++;
-            // Bajar pasajeros en esta terminal
             bajarPasajeros();
         }
     }
@@ -55,7 +53,6 @@ public class Terminal {
         for (Pasajero p : pasajeros) {
             if (p.getDestino().equals(getTerminalActual())) {
                 bajados++;
-                // Liberar asiento
                 for (Asiento a : asientos) {
                     if (a.getPasajero() == p) {
                         a.desocupar();
